@@ -1,29 +1,69 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Pastel-themed color scheme for SheSecure app
+ * Colors are designed to be calming and user-friendly
  */
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Pastel color palette
+const pastelPink = '#FFD6E8';
+const pastelLavender = '#E6D9F5';
+const pastelMint = '#D4F4E8';
+const pastelPeach = '#FFE5D4';
+const pastelBlue = '#D4E6F7';
+const softPink = '#FFB3D1';
+const softPurple = '#C8A8E9';
+const softMint = '#A8E6CF';
+const softCoral = '#FFB3A7';
+const softBlue = '#A8D5E2';
+
+const tintColorLight = '#C8A8E9'; // Soft purple
+const tintColorDark = '#E6D9F5'; // Pastel lavender
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: '#4A4A4A',
+    background: '#FFF9FC', // Very light pink-white
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: '#8B7FA8',
+    tabIconDefault: '#B8B8B8',
     tabIconSelected: tintColorLight,
+    primary: softPink,
+    secondary: softPurple,
+    accent: softMint,
+    success: softMint,
+    warning: softCoral,
+    error: '#FF8A95',
+    card: '#FFFFFF',
+    border: '#F0E6F0',
+    sos: '#FF6B6B', // Bright red for SOS button
+    deviceConnected: softMint,
+    deviceDisconnected: '#FFB3B3',
+    hotspotHigh: '#FFB3B3',
+    hotspotMedium: '#FFD9B3',
+    hotspotLow: softMint,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    text: '#F5F5F5',
+    background: '#2A1F2E',
     tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
+    icon: '#C8B8D8',
+    tabIconDefault: '#8B7FA8',
     tabIconSelected: tintColorDark,
+    primary: '#D4A5C8',
+    secondary: '#B8A5D4',
+    accent: '#A5D4C8',
+    success: '#A5D4C8',
+    warning: '#D4B8A5',
+    error: '#FF8A95',
+    card: '#3A2F3E',
+    border: '#4A3F4E',
+    sos: '#FF6B6B',
+    deviceConnected: '#A5D4C8',
+    deviceDisconnected: '#D4A5A5',
+    hotspotHigh: '#D4A5A5',
+    hotspotMedium: '#D4B8A5',
+    hotspotLow: '#A5D4C8',
   },
 };
 

@@ -9,7 +9,13 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SheSecure needs your location to send emergency alerts with your coordinates.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "SheSecure needs your location to send emergency alerts with your coordinates.",
+        "NSMicrophoneUsageDescription": "SheSecure needs microphone access to detect distress keywords like 'help' for emergency alerts.",
+        "NSSpeechRecognitionUsageDescription": "SheSecure needs speech recognition to detect emergency keywords and trigger alerts."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -18,6 +24,12 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO"
+      ],
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
@@ -27,6 +39,18 @@
     },
     "plugins": [
       "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "SheSecure needs your location to send emergency alerts with your coordinates."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "SheSecure needs microphone access to detect distress keywords for emergency alerts."
+        }
+      ],
       [
         "expo-splash-screen",
         {
